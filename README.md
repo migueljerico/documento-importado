@@ -10,6 +10,11 @@
 
 ---
 
+## 📸 Vista Previa del Dashboard
+
+![Vista Previa del Dashboard de Academia Imagine](./screenshots/Captura_Dashboard_Academia_Imagine.png)
+---
+
 ## 🔗 Acceso / Demo
 
 [![Descargar .pbix](https://img.shields.io/badge/⬇️%20Descargar%20Dashboard-Power%20BI%20(.pbix)-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/migueljerico/powerbi-dashboard-academia-imagine/raw/main/Ejercicio_Practico_Visualizacion_Power_BI_Miguel_Jerico.pbix)
